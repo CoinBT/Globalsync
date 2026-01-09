@@ -87,4 +87,4 @@ This project is licensed under the **MIT License**.
 If you find this project helpful or interesting, feel free to leave a ⭐  
 You can also support my learning journey here:
 
-[![Buy Me A Coffee](https://buymeacoffee.com/noobman)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/noobman)
